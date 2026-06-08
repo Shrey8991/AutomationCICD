@@ -1,0 +1,30 @@
+[
+{
+  "email" : "yoloo@gmail.com",
+  "password": "Yolo@12345",
+  "product" : "ZARA COAT 3"
+    
+},
+
+{
+    "email" : "rahulg@gmail.com",
+    "password": "abcd@8899P",
+    "product" : "ADIDAS ORIGINAL"
+    
+},
+{
+    "email" : "shrey1@gmail.com",
+    "password": "Shreyash@2",
+    "product" : "ZARA COAT 3"
+    
+},
+{
+    "email" : "shrey4@gmail.com",
+    "password": "Rohan@12345",
+    "product" : "ADIDAS ORIGINAL"
+    
+}
+
+
+
+]

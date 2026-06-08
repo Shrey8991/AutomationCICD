@@ -34,7 +34,7 @@ public class ErrorValidationsTest extends BaseTest{
 		String productName = "ZARA COAT 3";
 		
 		landingPage.loginApplication("shrey1@gmail.com", "Shreyash@3");
-		Assert.assertEquals("Incorrect email  password.", landingPage.getErrorMessage());
+		Assert.assertEquals("Incorrect email or password.", landingPage.getErrorMessage());
 	}
 	
 
